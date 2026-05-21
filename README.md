@@ -8,7 +8,6 @@
 ## 🧠 Course Overview
 This course provides an introduction to the fundamental concepts and techniques of computer vision. Students will learn about image processing, feature extraction, object detection, and deep learning-based vision models. Hands-on labs and projects will reinforce theoretical concepts with practical applications.
 
-
 ## 📚 Topics to be Covered (probably)
 - Introduction to Image Processing
 - Feature Detection and Extraction
